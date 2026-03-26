@@ -2,4 +2,16 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="light_grey">#DBFFEE</color>
+    <color name="dark_grey">#354536</color>
+    <color name="light_blue">#87DEDE</color>
+    <color name="cyran">#8FE9FF</color>
+    <color name="dark_blue">#87B3DE</color>
+    <color name="icon_blue">#024E5A</color>
+    <color name="light_red">#DE8787</color>
+
+
+
+
+
 </resources>

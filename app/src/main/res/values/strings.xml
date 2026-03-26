@@ -1,3 +1,14 @@
 <resources>
     <string name="app_name">GestorAlumnos</string>
+
+    <string name="student">Student</string>
+    <string name="agenda">Agenda</string>
+    <string name="email">Email:</string>
+    <string name="center">Center:</string>
+    <string name="city">City:</string>
+    <string name="students">My students</string>
+
+    <string name="title_student_list">Student List</string>
+    <string name="fab_navigate_description">Navigate to another screen</string>
+    <string name="student_description">Student description</string>
 </resources>
