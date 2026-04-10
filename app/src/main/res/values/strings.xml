@@ -7,8 +7,11 @@
     <string name="center">Center:</string>
     <string name="city">City:</string>
     <string name="students">My students</string>
+    <string name="tutor">Tutor:</string>
 
     <string name="title_student_list">Student List</string>
     <string name="fab_navigate_description">Navigate to another screen</string>
     <string name="student_description">Student description</string>
+
+    <string name="student_detail_title">Student details: %1$s</string>
 </resources>

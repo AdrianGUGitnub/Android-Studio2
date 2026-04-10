@@ -9,6 +9,5 @@
         <item name="colorSecondaryContainer">@color/light_blue</item>
         <item name="colorPrimaryContainer">@color/light_blue</item>
     </style>
-
     <style name="Theme.GestorAlumnos" parent="Base.Theme.GestorAlumnos" />
 </resources>
