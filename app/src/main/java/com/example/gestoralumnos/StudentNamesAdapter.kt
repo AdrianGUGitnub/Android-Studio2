@@ -28,9 +28,8 @@ class StudentNamesAdapter(
         fun bind(student: Student, isSelected: Boolean, onItemClick: (Int) -> Unit, position: Int) {
             with(binding) {
                 textViewStudentNameIndicator.text = student.name
-                val context = itemView.context
                 val colorRes = if (isSelected) R.color.cyran else android.R.color.darker_gray
-                textViewStudentNameIndicator.setTextColor(ContextCompat.getColor(context, colorRes))
+                textViewStudentNameIndicator.setTextColor(ContextCompat.getColor(root.context, colorRes))
                 viewSelectionIndicator.visibility = if (isSelected) View.VISIBLE else View.INVISIBLE
                 root.setOnClickListener { onItemClick(position) }
             }

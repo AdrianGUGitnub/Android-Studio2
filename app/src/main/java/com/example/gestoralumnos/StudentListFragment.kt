@@ -42,9 +42,7 @@ class StudentListFragment : Fragment() {
         binding.viewPagerNames.apply {
             adapter = namesAdapter
             offscreenPageLimit = PAGELIMIT
-            //explanation for the next line: as? is a safe cast operator that returns null if the cast is not possible. ?.let is a safe call operator that executes the code inside if the object is not null.
             (getChildAt(0) as? RecyclerView)?.let { recyclerView ->
-                //used .apply to set padding to recyclerview, I dont know if it is the best method of doing this but I could do this
                 recyclerView.apply {
                     setPadding(250, 0, 250, 0)
                     clipToPadding = false
