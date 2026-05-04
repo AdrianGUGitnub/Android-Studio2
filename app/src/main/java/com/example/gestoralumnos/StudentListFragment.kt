@@ -42,23 +42,19 @@ class StudentListFragment : Fragment() {
         binding.viewPagerNames.apply {
             adapter = namesAdapter
             offscreenPageLimit = PAGELIMIT
-            (getChildAt(0) as? RecyclerView)?.let { recyclerView ->
-                recyclerView.apply {
-                    setPadding(250, 0, 250, 0)
-                    clipToPadding = false
-                    overScrollMode = View.OVER_SCROLL_NEVER
-                }
+            (binding.viewPagerNames.getChildAt(0) as? RecyclerView)?.apply {
+                setPadding(250, 0, 250, 0)
+                clipToPadding = false
+                overScrollMode = View.OVER_SCROLL_NEVER
             }
         }
         binding.viewPagerCards.apply {
             adapter = StudentCardsAdapter(students)
             offscreenPageLimit = 1
-            (getChildAt(0) as? RecyclerView)?.let { recyclerView ->
-                recyclerView.apply {
-                    setPadding(0, 0, 0, 0)
-                    clipToPadding = false
-                    overScrollMode = View.OVER_SCROLL_NEVER
-                }
+            (binding.viewPagerCards.getChildAt(0) as? RecyclerView)?.apply {
+                setPadding(0, 0, 0, 0)
+                clipToPadding = false
+                overScrollMode = View.OVER_SCROLL_NEVER
             }
         }
         binding.viewPagerCards.onPageSelected { position ->namesAdapter.updateSelection(position)

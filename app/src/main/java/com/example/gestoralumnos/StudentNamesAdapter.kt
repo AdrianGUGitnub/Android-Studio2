@@ -23,7 +23,7 @@ class StudentNamesAdapter(
     override fun onCreateViewHolder(parent: ViewGroup, viewType: Int): NameViewHolder =
         NameViewHolder(ItemStudentNameBinding.inflate(LayoutInflater.from(parent.context), parent, false))
 
-    //Modificación de NameViewHolder para que actue de intermediario entre el adapter y el fragment
+    //Modification of NameViewHolder to act as an intermediary between the adapter and the fragment
     class NameViewHolder(val binding: ItemStudentNameBinding) : RecyclerView.ViewHolder(binding.root) {
         fun bind(student: Student, isSelected: Boolean, onItemClick: (Int) -> Unit, position: Int) {
             with(binding) {
@@ -37,7 +37,7 @@ class StudentNamesAdapter(
     }
 
     override fun onBindViewHolder(holder: NameViewHolder, position: Int) {
-        //Según he estado mirando, ahora getItem(position) es seguro porque ListAdapter gestiona la lista internamente
+        //As ive been looking, now getItem(position) is safe because ListAdapter manages the internal list
         holder.bind(
             student = getItem(position),
             isSelected = position == selectedPosition,

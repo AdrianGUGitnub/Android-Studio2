@@ -14,19 +14,18 @@ class StudentCardsAdapter(private val list: List<Student>) :
     }
 
     override fun onBindViewHolder(holder: CardViewHolder, position: Int) {
-        val s = list[position]
+        val student = list[position]
         val context = holder.itemView.context
         val tutorLabel = context.getString(R.string.tutor)
         with(holder.binding) {
-            textViewName.text = "${s.name} ${s.surname}"
-            textViewEmail.text = s.email
-            textViewCenter.text = s.center
-            textViewCity.text = s.city
-            textViewTutorName.text = "${tutorLabel} ${s.tutor.name} ${s.tutor.surname}"
-            textViewTutorEmail.text = s.tutor.email
-            imageViewStudentProfile.setImageResource(s.profilepic)
+            textViewName.text = "${student.name} ${student.surname}"
+            textViewEmail.text = student.email
+            textViewCenter.text = student.center
+            textViewCity.text = student.city
+            textViewTutorName.text = "${tutorLabel} ${student.tutor.name} ${student.tutor.surname}"
+            textViewTutorEmail.text = student.tutor.email
+            imageViewStudentProfile.setImageResource(student.profilepic)
         }
     }
-
     override fun getItemCount() = list.size
 }
